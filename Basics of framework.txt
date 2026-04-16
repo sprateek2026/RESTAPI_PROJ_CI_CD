@@ -1,0 +1,9 @@
+1 Understand the requirement and FRS or Swagger
+
+2 tools which are using RestAssured
+
+3 Framework Design
+
+4 Developement
+
+5 Execution and Continuous Integration

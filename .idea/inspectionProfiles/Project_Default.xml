@@ -1,0 +1,44 @@
+<component name="InspectionProjectProfileManager">
+  <profile version="1.0">
+    <option name="myName" value="Project Default" />
+    <inspection_tool class="VulnerableLibrariesLocal" enabled="true" level="WARNING" enabled_by_default="true">
+      <option name="isIgnoringEnabled" value="true" />
+      <option name="ignoredModules">
+        <list>
+          <option value="RestAssuredAutomationFramework" />
+          <option value="RestAssuredAutomationFramework" />
+          <option value="RestAssuredAutomationFramework" />
+          <option value="RestAssuredAutomationFramework" />
+          <option value="RestAssuredAutomationFramework" />
+          <option value="RestAssuredAutomationFramework" />
+          <option value="RestAssuredAutomationFramework" />
+          <option value="RestAssuredAutomationFramework" />
+        </list>
+      </option>
+      <option name="ignoredPackages">
+        <list>
+          <option value="com.google.code.gson:gson:2.8.6" />
+          <option value="org.mozilla:rhino:1.7.7.2" />
+          <option value="org.apache.commons:commons-lang3:3.5" />
+          <option value="org.yaml:snakeyaml:1.23" />
+          <option value="junit:junit:4.10" />
+          <option value="com.fasterxml.jackson.core:jackson-core:2.21.0" />
+          <option value="com.fasterxml.jackson.core:jackson-core:2.18.3" />
+          <option value="org.apache.commons:commons-lang3:3.16.0" />
+        </list>
+      </option>
+      <option name="ignoredReasons">
+        <list>
+          <option value="Not exploitable" />
+          <option value="Not exploitable" />
+          <option value="Not exploitable" />
+          <option value="Not exploitable" />
+          <option value="Not exploitable" />
+          <option value="Not exploitable" />
+          <option value="Not exploitable" />
+          <option value="Not exploitable" />
+        </list>
+      </option>
+    </inspection_tool>
+  </profile>
+</component>
